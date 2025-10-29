@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root signature="{24B6FA0B-0143-461A-9758-AEB9E9A9428B}" version="15.0" key="{E6850741-06F8-48A9-96EC-F7481D91CAE0}">
+	<children>
+		<child name="Conexão Bitbar" key="{A044BEE3-C1BB-4118-B9E5-FAC170E7682A}" path="Conexão Bitbar\Conexão Bitbar.mds" />
+	</children>
+	<testItems key="{EBF2F192-D4D7-42EA-B197-517A096A3F7B}">
+		<children>
+			<testItem key="{A044BEE3-C1BB-4118-B9E5-FAC170E7682A}" enabled="True" timeout="0" stopOnError="True" description="" />
+		</children>
+	</testItems>
+	<variables key="{4EC1EBFF-8A4C-4B7F-A9AC-C9E2D89ECF3E}" />
+	<analysis key="{5D4A2590-B2A1-41F1-8614-A2E046191C27}" />
+	<scc key="{C900492B-D218-429C-9AA0-264B7D78CA88}" name="Git Plugin">
+		<data />
+	</scc>
+</Root>
